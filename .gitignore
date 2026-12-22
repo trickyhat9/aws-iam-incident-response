@@ -1,0 +1,25 @@
+# Private forensic evidence
+evidence/
+ir-evidence/
+*.tar.gz
+*.json
+*.json.gz
+*.csv
+
+# Private or editable documents
+*.docx
+
+# Unreviewed screenshots
+screenshots/
+
+# Credentials and environment configuration
+.env
+.env.*
+.aws/
+*.pem
+*.key
+
+# Temporary files
+~$*
+.DS_Store
+Thumbs.db

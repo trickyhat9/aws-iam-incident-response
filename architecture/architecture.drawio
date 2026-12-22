@@ -1,0 +1,62 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="eTL1Pvvzqci-C3H-A7SS">
+    <mxGraphModel dx="735" dy="870" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yq2Dc69X11phrPOXdwdi-10" edge="1" parent="1" source="yq2Dc69X11phrPOXdwdi-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="yq2Dc69X11phrPOXdwdi-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#FF9933;strokeWidth=1;arcSize=18;fontSize=24;fontColor=#1B1F24;fillColor=#FFE6CC;" value="&lt;b&gt;CloudTrail&lt;/b&gt;&lt;div&gt;API activity&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="210" x="70" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-8" edge="1" parent="1" source="yq2Dc69X11phrPOXdwdi-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="yq2Dc69X11phrPOXdwdi-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#FF9933;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE6CC;" value="&lt;b style=&quot;font-size: 24px;&quot;&gt;VPC Flow Logs&lt;/b&gt;&lt;div style=&quot;font-size: 24px;&quot;&gt;Network traffic&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="210" x="310" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-9" edge="1" parent="1" source="yq2Dc69X11phrPOXdwdi-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="yq2Dc69X11phrPOXdwdi-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#FF9933;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#FFE6CC;" value="&lt;div style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;Route 53&lt;br&gt;&lt;/b&gt;DNS queries&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="210" x="550" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-11" edge="1" parent="1" source="yq2Dc69X11phrPOXdwdi-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;dashed=1;" target="yq2Dc69X11phrPOXdwdi-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-13" edge="1" parent="1" source="yq2Dc69X11phrPOXdwdi-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="yq2Dc69X11phrPOXdwdi-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="415" />
+              <mxPoint x="650" y="755" />
+            </Array>
+            <mxPoint x="759.9999999999998" y="585.3132530120481" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#336600;strokeWidth=1;arcSize=18;fontSize=24;fontColor=#1B1F24;fillColor=#E6FFCC;" value="&lt;b&gt;Amazon S3&lt;/b&gt;&lt;div&gt;Raw log storage&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="350" x="240" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-12" edge="1" parent="1" source="yq2Dc69X11phrPOXdwdi-6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="yq2Dc69X11phrPOXdwdi-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#7F00FF;strokeWidth=1;arcSize=18;fontSize=24;fontColor=#1B1F24;fillColor=#CCCCFF;" value="&lt;div&gt;&lt;b&gt;AWS Glue Data Catalog&lt;br&gt;&lt;/b&gt;Table schemas and metadata&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="350" x="240" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-15" edge="1" parent="1" source="yq2Dc69X11phrPOXdwdi-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="yq2Dc69X11phrPOXdwdi-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#007FFF;strokeWidth=1;arcSize=18;fontSize=24;fontColor=#1B1F24;fillColor=#CCE5FF;" value="&lt;div&gt;&lt;b&gt;Amazon Athena&lt;br&gt;&lt;/b&gt;SQL-based investigation&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="350" x="240" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="yq2Dc69X11phrPOXdwdi-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Security Analyst" vertex="1">
+          <mxGeometry height="30" width="190" x="320" y="860" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
